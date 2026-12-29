@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hash-table",
+    "name": "Hash Table",
+    "tagId": "6"
+  },
+  "updatedAt": "2026-12-29T16:55:58.338Z",
+  "problems": [
+    {
+      "frontendId": "3890",
+      "title": "Integers With Multiple Sum of Two Cubes",
+      "slug": "integers-with-multiple-sum-of-two-cubes",
+      "problemName": "3890-integers-with-multiple-sum-of-two-cubes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integers-with-multiple-sum-of-two-cubes/",
+      "folderPath": "3890-integers-with-multiple-sum-of-two-cubes/",
+      "readmePath": "3890-integers-with-multiple-sum-of-two-cubes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3890-integers-with-multiple-sum-of-two-cubes.cpp",
+          "path": "3890-integers-with-multiple-sum-of-two-cubes/3890-integers-with-multiple-sum-of-two-cubes.cpp",
+          "sha": "a5950dfb724855cd8389ab58cf198a2426abd8e1",
+          "lastSyncedAt": "2026-12-29T16:55:58.338Z"
+        }
+      ]
+    }
+  ]
+}
